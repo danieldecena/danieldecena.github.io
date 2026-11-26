@@ -22,14 +22,14 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:13px;line-height:1.5;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.6;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:860px;margin:0 auto;padding:0 18px}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px}
 h1,h2,h3{font-weight:600;line-height:1.1;letter-spacing:-.03em}
-h2{font-size:15px;margin:0 0 3px}
-.sec{padding:26px 0;border-top:1px solid var(--border)}
-.sec-label{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:7px}
+h2{font-size:22px;margin:0 0 6px}
+.sec{padding:48px 0;border-top:1px solid var(--border)}
+.sec-label{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:7px}
 .sec-label::before{content:"› "}
 .mono{font-family:var(--mono)}
 /* Mono is the label voice, not the prose voice: section labels, tags, project
@@ -47,7 +47,7 @@ h2{font-size:15px;margin:0 0 3px}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:40px}
 .brand{display:flex;align-items:center;gap:8px;font-weight:600;font-size:12.5px;white-space:nowrap;flex-shrink:0}
 .navlinks{display:flex;align-items:center;gap:16px}
-.navlinks a{font-size:11.5px;color:var(--muted);transition:color .2s}
+.navlinks a{font-size:13px;color:var(--muted);transition:color .2s}
 .navlinks a:hover{color:var(--text)}
 .iconbtn{background:none;border:1px solid var(--border-2);border-radius:6px;width:26px;height:26px;cursor:pointer;color:var(--text);font-size:12px;display:inline-flex;align-items:center;justify-content:center}
 .navlinks .resume{border:1px solid var(--accent);color:var(--accent);padding:4px 9px;border-radius:6px;font-weight:500;font-size:11.5px}
@@ -62,10 +62,10 @@ h2{font-size:15px;margin:0 0 3px}
 @media(max-width:600px){.herorow{flex-direction:column;align-items:flex-start;gap:10px}}
 .hero{padding:20px 0 12px}
 .icebreak{font-family:var(--mono);font-size:10px;color:var(--accent);margin-bottom:7px;letter-spacing:0}
-.hero h1{font-size:clamp(18px,2.8vw,26px);margin:0 0 7px;text-transform:uppercase;letter-spacing:-.02em}
-.hero .lede{font-size:12px;color:var(--muted);max-width:500px;margin:0 0 12px;letter-spacing:0;line-height:1.5}
+.hero h1{font-size:clamp(24px,4vw,34px);margin:0 0 7px;text-transform:uppercase;letter-spacing:-.02em}
+.hero .lede{font-size:15px;color:var(--muted);max-width:500px;margin:0 0 12px;letter-spacing:0;line-height:1.5}
 .cta{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
-.btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:6px;font-weight:500;font-size:11px;cursor:pointer;border:1px solid var(--border-2);background:var(--surface);color:var(--text);transition:.2s;font-family:var(--mono);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:6px;font-weight:500;font-size:13px;cursor:pointer;border:1px solid var(--border-2);background:var(--surface);color:var(--text);transition:.2s;font-family:var(--mono);white-space:nowrap}
 .btn:hover{border-color:var(--accent);color:var(--accent)}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
 .btn.primary:hover{background:var(--accent-2);color:#fff}
@@ -146,13 +146,13 @@ h2{font-size:15px;margin:0 0 3px}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
 .proj{background:var(--surface);border:1px solid var(--border);border-radius:9px;padding:12px;transition:transform .25s,border-color .25s,box-shadow .25s;display:flex;flex-direction:column}
 .proj:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 6px 18px rgba(0,0,0,.06)}
-.proj .pt{font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:space-between;gap:8px;letter-spacing:-.01em}
-.proj .res{font-family:var(--mono);font-size:10px;color:var(--success);white-space:nowrap}
-.proj .pb{font-size:11.5px;color:var(--muted);margin:6px 0 9px;line-height:1.45}
+.proj .pt{font-size:15px;font-weight:600;display:flex;align-items:center;justify-content:space-between;gap:8px;letter-spacing:-.01em}
+.proj .res{font-family:var(--mono);font-size:11px;color:var(--success);white-space:nowrap}
+.proj .pb{font-size:14px;color:var(--muted);margin:6px 0 9px;line-height:1.45}
 .proj .pb b{color:var(--text);font-weight:600}
 .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:auto}
 .tag{font-size:9.5px;padding:2px 7px;border-radius:5px;background:var(--accent-weak);color:var(--accent);font-weight:500}
-.bridge{font-size:11px;color:var(--muted);border-top:1px solid var(--border);padding-top:7px;margin-top:9px;font-style:italic}
+.bridge{font-size:13px;color:var(--muted);border-top:1px solid var(--border);padding-top:7px;margin-top:9px;font-style:italic}
 
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
@@ -189,15 +189,15 @@ h2{font-size:15px;margin:0 0 3px}
 <header class="hero">
   <div class="wrap">
     <div class="herorow">
-      <h1 class="reveal" style="font-size:15px;margin:0;flex:1 1 16rem;min-width:0">MARKETING AUTOMATION &amp; OPERATIONS</h1>
+      <h1 class="reveal" style="margin:0;flex:1 1 16rem;min-width:0">MARKETING AUTOMATION &amp; OPERATIONS</h1>
       <div class="cta reveal" style="flex:none">
-        <a class="btn" href="https://linkedin.com/in/danieldecena" target="_blank" rel="noopener" style="width:82px;height:17px">LinkedIn</a>
-        <a class="btn primary" href="mailto:danieldecena@icloud.com" style="width:64px;height:16px">Email</a>
-        <a class="btn" href="Daniel_Resume.pdf" download style="width:78px;height:18px">Resume</a>
-        <a class="btn" href="mailto:danieldecena@icloud.com?subject=Freelance%20project" style="width:75px;height:17px">Hire me</a>
+        <a class="btn" href="https://linkedin.com/in/danieldecena" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn primary" href="mailto:danieldecena@icloud.com">Email</a>
+        <a class="btn" href="Daniel_Resume.pdf" download>Resume</a>
+        <a class="btn" href="mailto:danieldecena@icloud.com?subject=Freelance%20project">Hire me</a>
       </div>
     </div>
-    <div class="icebreak reveal" style="font-size:11px;font-weight:400;font-style:italic">Single Source of Truth — nobody trusts me, everybody quotes me</div>
+    <div class="icebreak reveal" style="font-size:13px;font-weight:400;font-style:italic">Single Source of Truth — nobody trusts me, everybody quotes me</div>
 
     <div class="chartcard reveal">
       <div class="chart-head">
@@ -357,8 +357,10 @@ h2{font-size:15px;margin:0 0 3px}
 
   /* theme */
   var tb=document.getElementById('themeBtn');
-  var savedTheme=localStorage.getItem('theme');
-  if(savedTheme){ document.documentElement.setAttribute('data-theme',savedTheme); tb.textContent=savedTheme==='dark'?'☀':'☾'; }
+  var savedTheme=null;
+  try{ savedTheme=localStorage.getItem('theme'); }catch(e){}
+  var startTheme=savedTheme||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+  document.documentElement.setAttribute('data-theme',startTheme); tb.textContent=startTheme==='dark'?'☀':'☾';
   tb.addEventListener('click',function(){
     var d=document.documentElement.getAttribute('data-theme')==='dark';
     var next=d?'light':'dark';
