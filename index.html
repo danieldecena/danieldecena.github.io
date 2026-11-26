@@ -143,9 +143,6 @@ h2{font-size:15px;margin:0 0 3px}
 .earlier{font-size:11px;color:var(--muted);margin-top:5px}
 
 /* projects */
-.filters{display:flex;gap:6px;flex-wrap:wrap;margin:5px 0 14px}
-.filters button{font:inherit;font-size:11px;padding:5px 11px;border-radius:6px;border:1px solid var(--border-2);background:transparent;color:var(--muted);cursor:pointer;transition:.2s}
-.filters button.active{background:var(--accent);border-color:var(--accent);color:#fff}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
 .proj{background:var(--surface);border:1px solid var(--border);border-radius:9px;padding:12px;transition:transform .25s,border-color .25s,box-shadow .25s;display:flex;flex-direction:column}
 .proj:hover{transform:translateY(-2px);border-color:var(--accent);box-shadow:0 6px 18px rgba(0,0,0,.06)}
@@ -156,20 +153,6 @@ h2{font-size:15px;margin:0 0 3px}
 .tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:auto}
 .tag{font-size:9.5px;padding:2px 7px;border-radius:5px;background:var(--accent-weak);color:var(--accent);font-weight:500}
 .bridge{font-size:11px;color:var(--muted);border-top:1px solid var(--border);padding-top:7px;margin-top:9px;font-style:italic}
-.hide{display:none!important}
-
-/* supporting + dashboards */
-.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:9px}
-.mcard{background:var(--surface-2);border:1px solid var(--border);border-radius:8px;padding:10px 12px}
-.mcard .mt{font-weight:600;font-size:12px}
-.mcard .md{font-size:10.5px;color:var(--muted);margin-top:2px}
-.dash{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:9px}
-.dcard{background:var(--surface);border:1px solid var(--border);border-radius:9px;overflow:hidden}
-.dprev{height:110px;background:var(--surface-2);border-bottom:1px solid var(--border);position:relative;overflow:hidden}
-.dprev svg{position:absolute;inset:0;width:100%;height:100%}
-.dmeta{padding:8px 11px}
-.dmeta .dt{font-weight:600;font-size:12px}
-.dmeta .dd{font-size:10.5px;color:var(--muted)}
 
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
@@ -319,64 +302,20 @@ h2{font-size:15px;margin:0 0 3px}
 
 <section class="sec" id="projects">
   <div class="wrap">
-    <div class="sec-label reveal">Featured projects</div>
-    <h2 class="reveal">Systems I've built</h2>
-    <div class="filters reveal" id="filters">
-      <button class="active" data-f="all">All</button>
-      <button data-f="automation">Automation</button>
-      <button data-f="data">Data</button>
-      <button data-f="marketing">Marketing</button>
-    </div>
+    <div class="sec-label reveal">Projects</div>
+    <h2 class="reveal">Products I've built</h2>
     <div class="pgrid" id="pgrid">
-      <article class="proj reveal" data-tags="automation data">
+      <article class="proj reveal">
         <div class="pt"><a href="/wa-fish-map/">WA Fish Map</a> <span class="res">▲ in App Store review</span></div>
         <div class="pb"><b>Problem:</b> Washington's fishing access, season timing and conditions live across WDFW pages, NOAA tide tables and buoy feeds — none of them usable at a boat ramp. <b>Built:</b> a native iPhone app mapping 477 WDFW access sites with live weather, tides for the nearest of 170 NOAA stations, buoy readings and a seasonal rating model; taken through Developer Program enrolment, TestFlight and App Store submission.</div>
         <div class="tags"><span class="tag">Swift</span><span class="tag">SwiftUI</span><span class="tag">MapKit</span><span class="tag">WeatherKit</span><span class="tag">152 tests</span></div>
         <div class="bridge">The only project here that went through Apple's full release pipeline — the one App Store advertisers live in.</div>
       </article>
-      <article class="proj reveal" data-tags="automation data marketing">
-        <div class="pt">JobScout <span class="res">▲ fully automated</span></div>
-        <div class="pb"><b>Problem:</b> job hunting is a high-volume, manual funnel. <b>Built:</b> scrapes ATS APIs (Greenhouse, Lever, Ashby, Workday), ranks postings with an embedding pre-filter, scores matches with an LLM, syncs status from Gmail, and autofills applications via background Safari.</div>
-        <div class="tags"><span class="tag">Python</span><span class="tag">LLM</span><span class="tag">ATS APIs</span><span class="tag">Gmail</span></div>
-        <div class="bridge">Same architecture as an inbound lead-scoring and nurture engine.</div>
+      <article class="proj reveal">
+        <div class="pt">ownly-app</div>
+        <div class="pb">Next.js · Stripe merchant checkout SaaS</div>
+        <div class="tags"><span class="tag">Next.js</span><span class="tag">Stripe</span></div>
       </article>
-      <article class="proj reveal" data-tags="automation marketing">
-        <div class="pt">LinkedIn Scan <span class="res">▲ 7 markets, deduped</span></div>
-        <div class="pb"><b>Built:</b> a deep multi-region scraper (7 markets × up to 10 pages) with dedupe/diff against persistent memory, outputting a scored, filterable board that feeds JobScout.</div>
-        <div class="tags"><span class="tag">Scraping</span><span class="tag">Dedup</span><span class="tag">Data hygiene</span></div>
-        <div class="bridge">Automated demand-gen sourcing plus the data hygiene that keeps a CRM trustworthy.</div>
-      </article>
-      <article class="proj reveal" data-tags="automation">
-        <div class="pt">safari-automation <span class="res">▲ 61 tests pass</span></div>
-        <div class="pb"><b>Built:</b> a background-browser automation framework with a Keychain-backed account manager and ATS signup adapters; drove a real LinkedIn Easy Apply end-to-end.</div>
-        <div class="tags"><span class="tag">AppleScript</span><span class="tag">Keychain</span><span class="tag">Testing</span></div>
-        <div class="bridge">Production-grade automation with real QA rigor — not brittle scripts.</div>
-      </article>
-      <article class="proj reveal" data-tags="automation data">
-        <div class="pt">dayagenda <span class="res">▲ multi-source sync</span></div>
-        <div class="pb"><b>Built:</b> a Rust TUI that synthesizes a daily task list from email, iMessage, calendar, and GitHub — with dedup, priority scoring, and provenance.</div>
-        <div class="tags"><span class="tag">Rust</span><span class="tag">Data integration</span><span class="tag">Dedup</span></div>
-        <div class="bridge">The same signal-consolidation and prioritization logic behind lifecycle orchestration.</div>
-      </article>
-      <article class="proj reveal" data-tags="data">
-        <div class="pt">Finance dashboard <span class="res">▲ live analytics</span></div>
-        <div class="pb"><b>Built:</b> a FastAPI + React app with a Plaid data pipeline feeding a live analytics UI and a terminal dashboard.</div>
-        <div class="tags"><span class="tag">FastAPI</span><span class="tag">React</span><span class="tag">Plaid</span></div>
-        <div class="bridge">Turning raw data into the operational dashboards every ops team needs.</div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="dashboards">
-  <div class="wrap">
-    <div class="sec-label reveal">Dashboards</div>
-    <h2 class="reveal">Tools I've shipped</h2>
-    <div class="mini" style="margin-top:26px">
-      <div class="mcard reveal"><div class="mt">claude-spinner</div><div class="md">Native macOS menu-bar app · 57 tests</div></div>
-      <div class="mcard reveal"><div class="mt">ownly-app</div><div class="md">Next.js · Stripe merchant checkout SaaS</div></div>
-      <div class="mcard reveal"><div class="mt">96.6 ROM Radio</div><div class="md">Web-radio PWA with pre-rendered shows</div></div>
-      <div class="mcard reveal"><div class="mt">clipper</div><div class="md">Content-pipeline automation &amp; tracking</div></div>
     </div>
   </div>
 </section>
@@ -459,20 +398,6 @@ h2{font-size:15px;margin:0 0 3px}
       var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){pa.style.transition='stroke-dashoffset 1s ease';pa.style.strokeDashoffset='0';o.unobserve(svg);}});},{threshold:.4});
       o.observe(svg);
     }
-  });
-
-  /* dashboard previews now use <image-slot> in markup */
-
-  /* project filter */
-  var filters=document.getElementById('filters');
-  filters.addEventListener('click',function(e){
-    var b=e.target.closest('button'); if(!b)return;
-    filters.querySelectorAll('button').forEach(function(x){x.classList.remove('active');});
-    b.classList.add('active');
-    var f=b.dataset.f;
-    document.querySelectorAll('#pgrid .proj').forEach(function(c){
-      c.classList.toggle('hide', f!=='all' && c.dataset.tags.indexOf(f)<0);
-    });
   });
 
   /* ===== hero role-adaptive chart ===== */
