@@ -3,7 +3,7 @@
 Personal one-page portfolio site — Daniel Decena, Marketing Automation & Operations.
 
 - **Stack:** static HTML/CSS/JS. No build step, no framework, no dependencies.
-- **Deploy:** GitHub Pages from `main` (repo `danieldecena/danieldecena.github.io`).
+- **Deploy:** GitHub Pages from `main` (repo `danieldecena/danieldecena.github.io`), served at `danieldecena.com` via `CNAME`.
   `.nojekyll` is present — Pages serves files as-is, no Jekyll processing.
 - **Entry point:** `index.html` (self-contained — styles are inlined in a `<style>`
   block; light/dark follows the visitor's device).
